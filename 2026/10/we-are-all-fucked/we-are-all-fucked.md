@@ -18,17 +18,17 @@ image-corner-radius: 24
 
 ### Droidcon Berlin - October '26 🇩🇪
 
-^ I didn't expect this talk to be accepted
+^ I didn't expect this talk to be accepted, committee called my bluff, foul language throughout
 
-^ A lot of references to articles
-
-^ Trying to capture the community sentiment
+^ A lot of references to articles, trying to capture the community sentiment
 
 ---
 
 [.footer: 20th Television Animation]
 
 ![75%](end-is-near-simpsons.avif)
+
+^ Might just be the rantings of a nay-sayer
 
 ^ Is the apocalypse near?
 
@@ -718,6 +718,14 @@ timeline
 > -- Samir Talwar
 
 ^ With many people having similar experience with vibe-coding
+
+---
+
+# The illusion of a post abundance society
+
+^ Some have speculated the idea of a post abundance society, where like in Star Trek food, resources and materials are in abundant supply on demand
+
+^ This idea is peddled by people who currently control the most wealth ever seen in human history, we'll not just be able to capitalise ourselves into socialism
 
 ---
 
