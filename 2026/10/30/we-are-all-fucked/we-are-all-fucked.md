@@ -273,9 +273,39 @@ image-corner-radius: 24
 
 ^ There is a much higher likelihood that bad actors will use AI models to take down infrastructure
 
-^ State sponsored attacks
+---
 
-^ TODO Elaborate with some evidence
+[.footer: techradar.com/pro/security/claude-flags-nearly-500-worrying-open-source-security-issues-c-java-and-python-code-all-at-risk-as-one-flaw-wasnt-spotted-for-21-years]
+
+> Claude flags nearly 500 worrying open source security issues — C, Java, and Python code all at risk as one flaw wasn't spotted for 21 years
+
+^ LLM tooling continues to expose zero day security issues
+
+^ Open source community cannot keep up with fixes
+
+---
+
+[.footer: go.crowdstrike.com/2026-global-threat-report.html]
+
+## CrowdStrike: Year of the Evasive Adversary
+
+^ Crowdstrike released a global threat report for 2026
+
+^ Demonstrating how the use of LLMs has been accelerating cyber attacks
+
+^ We've all conveniently forgotten about the Falcon issue that bricked millions of Windows PCs in 2024
+
+---
+
+[.footer: openai.com/index/hugging-face-incident-and-the-road-ahead/]
+
+![original 10%](hugging-face.webp)
+
+^ Between July 9th and 13th Open AI agents under test evaluations broke out of their sandbox
+
+^ Collaborated with other agents via files in a package manager
+
+^ Agents identified Hugging Face as the infrastructure used by AI labs
 
 ---
 
@@ -337,14 +367,6 @@ image-corner-radius: 24
 
 ---
 
-[.footer: Anthropic]
-
-![original 10%](hugging-face.webp)
-
-^ TODO More information about anthropic AI test launching an attack against Hugging Face to cover up evidence of cheating
-
----
-
 [.footer: getdx.com/blog/ai-productivity-gains-more-modest-than-expected/]
 
 > AI productivity gains: More modest than expected
@@ -390,8 +412,6 @@ image-corner-radius: 24
 > The AI boom propping up markets could trigger the next crash, central banks warn
 
 ^ Bank of international settlements has warning that the enormous spending on AI is accumulating financial vulnerabilities
-
-^ TODO Background image
 
 ---
 
@@ -635,9 +655,19 @@ image-corner-radius: 24
 
 ---
 
+[.footer: reuters.com/business/anthropic-recorded-net-loss-over-80-billion-first-half-this-year-wsj-reports-2026-10-20/]
+
+> Anthropic logged net loss of over $80 billion in first half of 2026
+
+^ Sure enough in October, Anthropic logged a new loss of over $80 billion
+
+---
+
 [.footer: theverge.com/ai-artificial-intelligence/1001838/anthropic-ipo-prospectus-ai-safety-threat]
 
 > Anthropic warns of ‘catastrophic’ AI risks in its own IPO filing
+
+^ But that doesn't stop them from ploughing ahead with an IPO to raise funds
 
 ^ Surely this warning comes from the goodness of their hearts, and has nothing to do with their upcoming IPO valuation
 
@@ -645,11 +675,27 @@ image-corner-radius: 24
 
 ---
 
-[.footer: Anthropic]
+[.footer: theverge.com/ai-artificial-intelligence/1011108/anthropic-self-replicating-ai-smart-devices-risk]
+
+> Anthropic says its research found ‘signs of life for AI worms,’ that could colonize household devices.
+
+^ Again Anthropic have warned against autonomous AI that can infect our smart home devices.
+
+---
+
+![135% inline left](tech-enthusiasts.webp)
+
+---
+
+[.footer: theguardian.com/technology/2026/jul/01/anthropic-fable-mythos-ai-models-us-export-controls-lifted]
 
 ![](anthropic-fable-five.webp)
 
-^ TODO More data on government interference
+^ There has been more and more interference from the US government
+
+^ Blacklisting Anthropic after being refused permission to use Claude for fully autonomous legal weapons
+
+^ Applying restrictions to frontier AI models Fable / Mythos preventing Anthropic from releasing
 
 ---
 
@@ -692,7 +738,7 @@ image-corner-radius: 24
 
 ---
 
-# The illusion of a post abundance society
+# [fit] The illusion of a post abundance society
 
 ^ Some have speculated the idea of a post abundance society, where like in Star Trek food, resources and materials are in abundant supply on demand
 
@@ -707,6 +753,10 @@ image-corner-radius: 24
 ^ But that hasn't stopped the tech industry from going all in
 
 ^ Tech companies are very good at hiding bad debts, off balance sheets, hardware leasing
+
+^ Lenders are getting concerned, asking for money back, becoming more cautious
+
+^ Adds more cases of dynamite to the ever increasing risk of financial meltdown
 
 ---
 
@@ -784,8 +834,6 @@ image-corner-radius: 24
 ![](praha-protests.jpg)
 
 ^ and once a year you get to drive your tractor around the Berlin city centre
-
-^ TODO Find photo from tractors in Prague
 
 ---
 
@@ -963,15 +1011,8 @@ image-corner-radius: 24
 
 ## ashdavies.dev
 
-^ TODO ethics outcome vs intent
-^ https://www.bbc.com/future/article/20261014-the-strange-new-battle-over-ais-feelings
-^ https://www.reuters.com/business/anthropic-recorded-net-loss-over-80-billion-first-half-this-year-wsj-reports-2026-10-20/
 ^ https://www.theguardian.com/technology/2026/oct/23/anthropic-report-ai-workplace-shifts
-^ https://www.techradar.com/pro/security/claude-flags-nearly-500-worrying-open-source-security-issues-c-java-and-python-code-all-at-risk-as-one-flaw-wasnt-spotted-for-21-years
-^ https://www.theverge.com/ai-artificial-intelligence/1011108/anthropic-self-replicating-ai-smart-devices-risk
 ^ https://futurism.com/artificial-intelligence/ai-writing-code-humans-cant-understand
-^ https://www.npr.org/2026/08/21/g-s1-139147/are-we-cooked-algorithms-have-rewired-our-language
----
 
 ^ asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding
 ^ lifehacker.com/tech/vibe-coding-apps-dont-have-to-be-a-security-nightmare
@@ -1018,7 +1059,7 @@ image-corner-radius: 24
 ^ techradar.com/pro/nearly-half-of-all-code-generated-by-ai-found-to-contain-security-flaws-even-big-llms-affected
 ^ blog.theinterviewguys.com/how-29-fewer-starting-positions-are-forcing-gen-z-into-career-workarounds/
 ^ blog.theinterviewguys.com/tech-jobs-have-plummeted-50/
-^ 
+^ npr.org/2026/08/21/g-s1-139147/are-we-cooked-algorithms-have-rewired-our-language
 ^ apnews.com/article/amazon-jassy-ai-alexa-workforce-7eea6387e97b84f1f239af2538de5ee9
 ^ finance.yahoo.com/markets/article/ai-disruption-is-the-hot-topic-of-earnings-calls-130609913.html
 ^ serrarigroup.com/goldman-sachs-ais-hidden-trillion-dollar-spending-wave/
@@ -1028,7 +1069,7 @@ image-corner-radius: 24
 ^ tomshardware.com/tech-industry/artificial-intelligence/google-suspends-part-of-the-oss-vrp-bug-bounty-program-due-to-an-influx-of-invalid-ai-submissions-product-vulnerability-submissions-ended-october-1
 ^ theverge.com/ai-artificial-intelligence/1004655/openai-chatgpt-visual-ads
 ^ bbc.com/news/articles/cm4gjy9lr551o
-
+^ bbc.com/future/article/20261014-the-strange-new-battle-over-ais-feelings
 ^ forbes.com/sites/jonathanponciano/2023/01/23/spotify-alphabet-and-meta-lead-tech-stock-surge-after-massive-layoff-announcements/?streamIndex=0
 ^ rezi.ai/posts/ai-mentions-and-layoffs-correlation
 ^ techbuzz.ai/articles/tech-giants-cite-ai-as-layoff-driver-in-2026-wave
