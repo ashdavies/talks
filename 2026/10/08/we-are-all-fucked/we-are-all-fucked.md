@@ -3,6 +3,7 @@ footer-style: #ffffff, Avenir Next Bold
 build-lists: true
 code-language: Kotlin
 slide-transition: fade(0.5)
+slidenumbers: true
 theme: Plex, 2
 time-budget: 40
 quote-author: #aaaaff
